@@ -1,0 +1,5 @@
+# Light dependencies for CI: no torch, no GPU.
+numpy
+scikit-learn
+pytest
+ruff

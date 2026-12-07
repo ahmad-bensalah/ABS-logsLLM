@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="t d">
+  <title id="t">ABS-logsLLM logo</title>
+  <desc id="d">Stacked log lines with one anomalous line in red, scanned by a lens.</desc>
+  <rect x="8" y="8" width="184" height="184" rx="40" fill="#141d38"/>
+
+  <!-- log lines: timestamp block + message -->
+  <g fill="#3b4a72">
+    <rect x="36" y="44" width="14" height="10" rx="3"/><rect x="56" y="44" width="96" height="10" rx="3"/>
+    <rect x="36" y="66" width="14" height="10" rx="3"/><rect x="56" y="66" width="72" height="10" rx="3"/>
+    <rect x="36" y="132" width="14" height="10" rx="3"/><rect x="56" y="132" width="84" height="10" rx="3"/>
+    <rect x="36" y="154" width="14" height="10" rx="3"/><rect x="56" y="154" width="60" height="10" rx="3"/>
+  </g>
+  <!-- the anomalous line -->
+  <rect x="36" y="99" width="14" height="10" rx="3" fill="#fb7185"/>
+  <rect x="56" y="99" width="108" height="10" rx="3" fill="#f43f5e"/>
+
+  <!-- lens: ring and handle -->
+  <circle cx="120" cy="104" r="34" fill="none" stroke="#7dd3fc" stroke-width="8"/>
+  <line x1="145" y1="129" x2="166" y2="150" stroke="#818cf8" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- spark: the LLM -->
+  <path d="M158 34 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" fill="#fde68a"/>
+</svg>
