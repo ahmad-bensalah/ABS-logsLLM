@@ -9,7 +9,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `eval.py` now takes command-line flags (`--dataset`, `--data-path`, `--bert-path`, `--llama-path`, `--device`, …) instead of hard-coded paths.
 - `--output metrics.json` writes the evaluation results as JSON.
 - `metrics.py`, a torch-free module for parsing answers and scoring them, with unit tests.
-- GitHub Actions CI (ruff and pytest on Python 3.8 and 3.11) and Dependabot for workflow updates.
+- GitHub Actions CI (ruff and pytest on Python 3.10 and 3.12) and Dependabot for workflow updates.
 
 ### Fixed
 - A capitalised model answer such as `Anomalous` was counted as normal.
